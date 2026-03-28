@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prajita Hadkhale | Cybersecurity</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">Portfolio.</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HOME / HERO
+══════════════════════════════════════ -->
+<section id="home">
+
+  <div class="hero-content">
+    <div class="hero-tag">// NETWORKING &amp; CYBERSECURITY</div>
+    <h1 class="hero-name">PRAJITA<br><span>HADKHALE</span></h1>
+    <div class="hero-title">
+      <span id="typed"></span><span class="cursor"></span>
+    </div>
+    <p class="hero-desc">
+      Passionate about identifying vulnerabilities and securing digital systems.
+      Building a career in cybersecurity — one packet at a time.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-solid">View Projects</a>
+      <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div>
+        <div class="stat-num">5</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+      <div>
+        <div class="stat-num">1</div>
+        <div class="stat-label">Internship</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Hero Photo
+       HOW TO ADD YOUR PHOTO:
+       1. Create a folder called "images" next to index.html
+       2. Save your photo as hero.jpg inside it
+       3. Delete the placeholder div
+       4. Uncomment the img tag below -->
+  <div class="hero-photo-wrap">
+    <div class="hero-photo-frame">
+      <img src="images/hero.jpg" alt="Prajita Hadkhale" />
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT ME
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="sec-header reveal">
+    <span class="sec-num">01.</span>
+    <h2 class="sec-title">ABOUT_ME</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="about-grid">
+
+    <!-- LEFT: Bio + CV Download -->
+    <div class="reveal">
+      <div class="about-text">
+        <p>
+          I'm a motivated <strong>Networking &amp; Cybersecurity student</strong>
+          at Islington College (London Metropolitan University), based in Kathmandu, Nepal.
+        </p>
+        <p>
+          My focus is on network security, ethical hacking, and system protection.
+          Passionate about finding weaknesses before attackers do — and building defenses that hold.
+        </p>
+        <p>
+          Currently pursuing my degree, I am also gaining practical experience through an
+          internship at Islington College. Alongside this, I am developing hands-on skills
+          through projects in Java, Python, and JavaScript, while working towards industry
+          certifications (Fortinet, AWS, EC-Council).
+        </p>
+
+        <!-- CV DOWNLOAD
+             1. Place your CV PDF next to index.html e.g. Prajita_CV.pdf
+             2. Update the href below -->
+        <a href="Prajita_CV.pdf" download class="cv-download">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/>
+          </svg>
+          Download CV
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT: Experience (hidden toggle) + Certifications -->
+    <div class="reveal">
+
+      <!-- EXPERIENCE — locked, click to expand -->
+      <div class="exp-block">
+        <button class="exp-toggle" onclick="toggleExp(this)" aria-expanded="false">
+          <span class="exp-toggle-label">
+            <span class="exp-icon">🔒</span>
+            // EXPERIENCE
+          </span>
+          <span class="exp-arrow">▸</span>
+        </button>
+        <div class="exp-content" id="expContent">
+          <div class="exp-card">
+            <div class="exp-role">IT Intern</div>
+            <div class="exp-place">Islington College &nbsp;·&nbsp; Feb 2026</div>
+            <ul class="exp-list">
+              <li>Troubleshot system and network issues in a lab environment</li>
+              <li>Configured virtual machines using Oracle VirtualBox for testing</li>
+              <li>Performed network simulations using Cisco Packet Tracer &amp; Cisco Routers</li>
+              <li>Supported implementation of basic security practices and system monitoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS — always visible -->
+      <div class="cert-block">
+        <div class="cert-block-title">// CERTIFICATIONS</div>
+        <div class="cert-item"><span class="cert-dot">▸</span>Fortinet Certified Fundamentals Cybersecurity</div>
+        <div class="cert-item"><span class="cert-dot">▸</span>AWS Academy Graduate – Cloud Foundations</div>
+        <div class="cert-item"><span class="cert-dot">▸</span>Technical Introduction to Cybersecurity 3.0</div>
+        <div class="cert-item"><span class="cert-dot">▸</span>Introduction to the Threat Landscape 3.0</div>
+        <div class="cert-item"><span class="cert-dot">▸</span>Getting Started in Cybersecurity 3.0</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     PROJECTS
+══════════════════════════════════════ -->
+<section id="projects">
+  <div class="sec-header reveal">
+    <span class="sec-num">02.</span>
+    <h2 class="sec-title">PROJECTS</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <div class="proj-tag">// Java · Desktop App</div>
+      <div class="proj-title">Gym Membership Management System</div>
+      <div class="proj-desc">Desktop app managing gym operations — members, billing, attendance, and file-based data persistence.</div>
+      <div class="proj-stack">
+        <span class="proj-tech">Java</span><span class="proj-tech">GUI Dev</span>
+        <span class="proj-tech">File I/O</span><span class="proj-tech">OOP</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="proj-tag">// Python · Inventory</div>
+      <div class="proj-title">WeCare Skincare Inventory System</div>
+      <div class="proj-desc">Inventory management for a skincare store — product tracking, restocking logic, and invoice generation.</div>
+      <div class="proj-stack">
+        <span class="proj-tech">Python</span><span class="proj-tech">File Handling</span><span class="proj-tech">CLI</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="proj-tag">// Frontend · E-Commerce</div>
+      <div class="proj-title">Watch Shop E-Commerce Website</div>
+      <div class="proj-desc">Responsive frontend for an online watch store with interactive product pages and multi-device support.</div>
+      <div class="proj-stack">
+        <span class="proj-tech">HTML</span><span class="proj-tech">CSS</span><span class="proj-tech">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="proj-tag">// Cybersecurity · Crypto</div>
+      <div class="proj-title">Custom Encryption &amp; Decryption Tool</div>
+      <div class="proj-desc">Security tool demonstrating encryption, decryption, hashing, and salting — simulating secure communication.</div>
+      <div class="proj-stack">
+        <span class="proj-tech">Cryptography</span><span class="proj-tech">Hashing</span>
+        <span class="proj-tech">Salting</span><span class="proj-tech">Python</span>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="proj-tag">// Frontend · Portfolio</div>
+      <div class="proj-title">Personal Portfolio Website</div>
+      <div class="proj-desc">Fully responsive portfolio with structured project showcase, interactive UI, and integrated contact section.</div>
+      <div class="proj-stack">
+        <span class="proj-tech">HTML</span><span class="proj-tech">CSS</span><span class="proj-tech">JavaScript</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SKILLS
+══════════════════════════════════════ -->
+<section id="skills">
+  <div class="sec-header reveal">
+    <span class="sec-num">03.</span>
+    <h2 class="sec-title">SKILLS_MAP</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-group reveal">
+      <div class="skill-group-title">// Networking</div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>TCP/IP</span><span class="skill-bar-pct">80%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="80"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Subnetting</span><span class="skill-bar-pct">75%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="75"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Cisco Packet Tracer</span><span class="skill-bar-pct">70%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="70"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Basic Routing</span><span class="skill-bar-pct">65%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="65"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <div class="skill-group-title">// Cybersecurity</div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Cryptography</span><span class="skill-bar-pct">72%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="72"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Vulnerability Awareness</span><span class="skill-bar-pct">70%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="70"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Hashing &amp; Salting</span><span class="skill-bar-pct">68%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="68"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>System Monitoring</span><span class="skill-bar-pct">65%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="65"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <div class="skill-group-title">// Programming</div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Java (OOP / GUI)</span><span class="skill-bar-pct">78%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="78"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Python</span><span class="skill-bar-pct">75%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="75"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>JavaScript</span><span class="skill-bar-pct">70%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="70"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>HTML / CSS</span><span class="skill-bar-pct">80%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="80"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-group reveal">
+      <div class="skill-group-title">// Tools &amp; Platforms</div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>VirtualBox</span><span class="skill-bar-pct">75%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="75"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>VS Code</span><span class="skill-bar-pct">85%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="85"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>AWS Cloud</span><span class="skill-bar-pct">60%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="60"></div></div>
+      </div>
+      <div class="skill-bar-row">
+        <div class="skill-bar-top"><span>Cisco Routers</span><span class="skill-bar-pct">65%</span></div>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-w="65"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section id="contact">
+  <div class="sec-header reveal">
+    <span class="sec-num">04.</span>
+    <h2 class="sec-title">CONTACT</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="contact-wrap">
+
+    <!-- LEFT: Contact links -->
+    <div class="contact-info reveal">
+      <p>Open to internship opportunities, cybersecurity collaborations, and entry-level roles. Let's connect.</p>
+
+      <a href="mailto:prajitahadkhale@gmail.com" class="contact-link">
+        <span class="contact-link-icon">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </span>
+        <span class="contact-link-text">prajitahadkhale@gmail.com</span>
+      </a>
+
+      <div class="contact-link" style="cursor:default;">
+        <span class="contact-link-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5 14.5 7.62 14.5 9 13.38 11.5 12 11.5z"/></svg>
+        </span>
+        <span class="contact-link-text">Kapan, Kathmandu, Nepal</span>
+      </div>
+
+      <!-- GitHub with icon — visible to all -->
+      <a href="https://github.com/prajitahadkhale-byte" target="_blank" rel="noopener" class="contact-link">
+        <span class="contact-link-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </span>
+        <span class="contact-link-text">github.com/PrajitaHadkhale</span>
+      </a>
+
+      <!-- LinkedIn with icon — visible to all -->
+      <a href="https://www.linkedin.com/in/prajita-hadkhale-4335103a8/" target="_blank" rel="noopener" class="contact-link">
+        <span class="contact-link-icon">
+          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </span>
+        <span class="contact-link-text">linkedin.com/in/PrajitaHadkhale</span>
+      </a>
+    </div>
+
+    <!-- RIGHT: Formspree form
+         SETUP: Replace YOUR_FORM_ID with your real Formspree form ID
+         e.g. action="https://formspree.io/f/xpzgkbjw" -->
+    <div class="reveal">
+      <form class="contact-form" id="contactForm"
+            action="https://formspree.io/f/xqegenyk"
+            method="POST">
+        <div class="form-group">
+          <label class="form-label" for="name">// Your Name</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Emily Ross" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">// Your Email</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="hello@example.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="subject">// Subject</label>
+          <input class="form-input" type="text" id="subject" name="subject" placeholder="General Inquiry" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">// Message</label>
+          <textarea class="form-textarea" id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+        </div>
+        <div class="form-status" id="formStatus"></div>
+        <button type="submit" class="btn btn-solid">SEND_MESSAGE →</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <span>PRAJITA HADKHALE</span> · Networking &amp; Cybersecurity · Kathmandu, Nepal<br/>
+  <span class="footer-sub">Built with HTML · CSS · JS · © 2026</span>
+</footer>
+
+
+<script>
+/* Typed effect */
+const phrases = ['Cybersecurity Student','Network Security Enthusiast','Ethical Hacking Learner','Vulnerability Hunter'];
+let pi = 0, ci = 0, del = false;
+const typedEl = document.getElementById('typed');
+function type() {
+  const p = phrases[pi];
+  if (!del) { typedEl.textContent = p.slice(0,ci++); if(ci>p.length){del=true;setTimeout(type,1400);return;} }
+  else       { typedEl.textContent = p.slice(0,ci--); if(ci<0){del=false;pi=(pi+1)%phrases.length;ci=0;} }
+  setTimeout(type, del?40:80);
+}
+type();
+
+/* Mobile nav */
+document.getElementById('navToggle').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+/* Active nav highlight on scroll */
+const sections = document.querySelectorAll('section[id]');
+const navAs    = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  sections.forEach(s => { if(window.scrollY >= s.offsetTop - 80) cur = s.id; });
+  navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href')==='#'+cur));
+});
+
+/* Scroll reveal + animate skill bars */
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('.skill-bar-fill').forEach(b => b.style.width = b.dataset.w+'%');
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(r => obs.observe(r));
+
+/* Toggle experience */
+function toggleExp(btn) {
+  const content  = document.getElementById('expContent');
+  const icon     = btn.querySelector('.exp-icon');
+  const arrow    = btn.querySelector('.exp-arrow');
+  const expanded = btn.getAttribute('aria-expanded') === 'true';
+  btn.setAttribute('aria-expanded', String(!expanded));
+  content.classList.toggle('open', !expanded);
+  icon.textContent      = expanded ? '🔒' : '🔓';
+  arrow.style.transform = expanded ? 'rotate(0deg)' : 'rotate(90deg)';
+}
+
+/* Formspree AJAX */
+const form   = document.getElementById('contactForm');
+const status = document.getElementById('formStatus');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = form.querySelector('button[type="submit"]');
+  btn.textContent = 'SENDING...';
+  btn.disabled = true;
+  try {
+    const res = await fetch(form.action, {
+      method:'POST', body:new FormData(form), headers:{Accept:'application/json'}
+    });
+    if(res.ok){
+      status.textContent = '✓ Message sent! I will get back to you soon.';
+      status.className   = 'form-status success';
+      form.reset();
+    } else {
+      status.textContent = '✗ Something went wrong. Please try again.';
+      status.className   = 'form-status error';
+    }
+  } catch {
+    status.textContent = '✗ Network error. Please try again.';
+    status.className   = 'form-status error';
+  }
+  btn.textContent = 'SEND_MESSAGE →';
+  btn.disabled = false;
+});
+</script>
+
+</body>
+</html>
